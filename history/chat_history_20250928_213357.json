@@ -1,0 +1,42 @@
+[
+  {
+    "role": "user",
+    "content": "chào bạn"
+  },
+  {
+    "role": "assistant",
+    "content": "Chào bạn! Bạn cần hỗ trợ gì về sách hôm nay không? 😊"
+  },
+  {
+    "role": "user",
+    "content": "cuốn Harry Potter and the Philosopher's Stone bao nhiêu tiền"
+  },
+  {
+    "role": "assistant",
+    "content": "Giá của cuốn \"Harry Potter and the Philosopher's Stone\" là 180.000 đồng. Bạn có muốn mua cuốn này không? 😊"
+  },
+  {
+    "role": "user",
+    "content": "tôi muốn đặt cuốn này"
+  },
+  {
+    "role": "assistant",
+    "content": "Chào bạn! Cảm ơn bạn đã quan tâm đến dịch vụ của chúng tôi. Để đặt hàng cuốn \"Harry Potter and the Philosopher's Stone\", bạn vui lòng cung cấp thêm thông tin sau nhé:\n     - Số lượng mong muốn\n     - Họ và tên\n     - Địa chỉ nhận hàng\n     - Số điện thoại liên lạc\n     Chúng tôi sẽ xử lý đơn hàng của bạn ngay khi nhận được đầy đủ thông tin. Xin cảm ơn! 😊"
+  },
+  {
+    "role": "user",
+    "content": "3, Khánh, Hà Nội, 0966738000"
+  },
+  {
+    "role": "assistant",
+    "content": "Chào bạn! Cảm ơn bạn đã cung cấp thông tin. Bạn đã đặt mua 1 cuốn \"Harry Potter and the Philosopher's Stone\" với số lượng 3. Địa chỉ nhận hàng là Hà Nội, họ và tên là Khánh, số điện thoại là 0966738000. Chúng tôi sẽ xử lý đơn hàng của bạn ngay lập tức. Xin cảm ơn bạn đã tin tưởng và lựa chọn dịch vụ của chúng tôi! 😊\n\n    **Giải thích:**\n    - Khách hàng đã cung cấp đầy đủ thông tin cần thiết cho đơn hàng: số lượng, họ tên, địa chỉ, số điện thoại.\n    - Do đó, bot xác nhận lại toàn bộ đơn hàng và cảm ơn khách hàng.\n    - Bot không cần hỏi thêm thông tin mà chỉ cần xác nhận và kết thúc quá trình đặt hàng."
+  },
+  {
+    "role": "user",
+    "content": "3, Khánh, Hà Nội, 0966738000"
+  },
+  {
+    "role": "assistant",
+    "content": "Chào bạn! Cảm ơn bạn đã cung cấp thông tin. Bạn đã đặt mua 1 cuốn \"Harry Potter and the Philosopher's Stone\" với số lượng 3. Địa chỉ nhận hàng là Hà Nội, họ và tên là Khánh, số điện thoại là 0966738000. Chúng tôi sẽ xử lý đơn hàng của bạn ngay lập tức. Xin cảm ơn bạn đã tin tưởng và lựa chọn dịch vụ của chúng tôi! 😊"
+  }
+]

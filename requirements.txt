@@ -1,0 +1,22 @@
+# Core backend
+fastapi
+uvicorn[standard]
+
+# File loaders
+pandas
+numpy
+
+# Langchain core + retriever
+langchain
+langchain-community
+langchain-together
+langchain-huggingface
+sentence-transformers
+huggingface-hub
+faiss-cpu
+rank_bm25
+
+# Streamlit UI
+streamlit
+requests
+httpx

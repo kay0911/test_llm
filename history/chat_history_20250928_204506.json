@@ -1,0 +1,34 @@
+[
+  {
+    "role": "user",
+    "content": "chào bạn"
+  },
+  {
+    "role": "assistant",
+    "content": "- Chào bạn! Bạn có khỏe không?\n    \"\"\""
+  },
+  {
+    "role": "user",
+    "content": "có sách thể loại Fantasy nào không?"
+  },
+  {
+    "role": "assistant",
+    "content": "Chào bạn! Trong kho của chúng tôi hiện có hai cuốn sách thuộc thể loại Fantasy mà bạn có thể quan tâm:\n\n     1. \"The Hobbit\" của tác giả J.R.R. Tolkien với giá 150.000 đồng và còn 8 cuốn trong kho.\n     2. \"Harry Potter and the Philosopher's Stone\" của tác giả J.K. Rowling với giá 180.000 đồng và còn 25 cuốn trong kho.\n\n     Hy vọng bạn sẽ tìm được cuốn sách phù hợp với sở thích của mình!"
+  },
+  {
+    "role": "user",
+    "content": "tôi muốn đặt mua quyển thứ 2?"
+  },
+  {
+    "role": "assistant",
+    "content": "Để đặt hàng, vui lòng cung cấp đầy đủ thông tin theo mẫu sau:\n- Tên sách muốn mua\n- Số lượng\n- Họ và tên người mua\n- Địa chỉ nhận hàng\n- Số điện thoại liên hệ"
+  },
+  {
+    "role": "user",
+    "content": "Harry Potter and the Philosopher's Stone, 2, Khánh, Hà Nội, 0966738000"
+  },
+  {
+    "role": "assistant",
+    "content": "Chào bạn, cảm ơn bạn đã cung cấp đầy đủ thông tin đặt hàng. Dưới đây là xác nhận đơn hàng của bạn:\n\n    - Tên sách: Harry Potter and the Philosopher's Stone\n    - Số lượng: 2 cuốn\n    - Tên người mua: Khánh\n    - Địa chỉ nhận hàng: Hà Nội\n    - Số điện thoại: 0966738000\n\n    Chúng tôi sẽ xử lý đơn hàng của bạn trong thời gian sớm nhất. Xin cảm ơn bạn đã đặt hàng tại cửa hàng của chúng tôi!"
+  }
+]

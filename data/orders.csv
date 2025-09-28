@@ -1,0 +1,4 @@
+order_id,customer_name,phone,address,book_id,quantity,status
+1,Nguyen Van A,912345678,Hanoi,1,2,Pending
+2,Tran Thi B,987654321,Ho Chi Minh,7,1,Shipped
+3,Le Van C,933222111,Da Nang,3,3,Pending

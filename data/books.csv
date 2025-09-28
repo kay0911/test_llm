@@ -1,0 +1,11 @@
+book_id,title,author,price,stock,category
+1,The Great Gatsby,F. Scott Fitzgerald,120000,15,Fiction
+2,To Kill a Mockingbird,Harper Lee,135000,14,Fiction
+3,1984,George Orwell,110000,12,Dystopian
+4,Pride and Prejudice,Jane Austen,99000,18,Romance
+5,The Catcher in the Rye,J.D. Salinger,125000,10,Fiction
+6,The Hobbit,J.R.R. Tolkien,150000,8,Fantasy
+7,Harry Potter and the Philosopher's Stone,J.K. Rowling,180000,25,Fantasy
+8,The Da Vinci Code,Dan Brown,140000,14,Thriller
+9,The Alchemist,Paulo Coelho,95000,30,Philosophy
+10,Sapiens,Yuval Noah Harari,200000,22,History
